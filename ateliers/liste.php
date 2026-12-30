@@ -23,6 +23,9 @@ $rows = $query->fetchAll(PDO::FETCH_ASSOC);
         </thead>
         <tbody>
             <?php foreach ($rows as $row):?>
+                <form method="POST">
+                    <input type="hidden" name="id" value="<?= $row['id']?>">
+                </form>
                 <tr>
                     <td><?= $row['modele'] ?></td>
                     <td><?= $row['reference'] ?></td>
